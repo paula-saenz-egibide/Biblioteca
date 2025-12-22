@@ -46,6 +46,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="CONTROLADOR\Controlador.cs" />
     <Compile Include="MODELO\prueba.cs" />
     <Compile Include="VISTA\borrarUsuario.cs" />
     <Compile Include="VISTA\Gestor.cs">
