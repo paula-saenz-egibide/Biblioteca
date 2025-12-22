@@ -46,6 +46,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="MODELO\prueba.cs" />
     <Compile Include="VISTA\Gestor.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -81,7 +82,6 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="CONTROLADOR\" />
-    <Folder Include="MODELO\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
